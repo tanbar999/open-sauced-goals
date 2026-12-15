@@ -1,9 +1,9 @@
 [
   {
     "full_name": "kubernetes/kubernetes",
-    "stargazers_count": 128953,
-    "open_issues_count": 3475,
-    "forks_count": 45091
+    "stargazers_count": 127705,
+    "open_issues_count": 3532,
+    "forks_count": 44950
   },
   {
     "full_name": "datreeio/datree",
@@ -13,44 +13,44 @@
   },
   {
     "full_name": "Developer-Y/cs-video-courses",
-    "stargazers_count": 85159,
+    "stargazers_count": 85185,
     "open_issues_count": 5,
-    "forks_count": 11672
+    "forks_count": 11673
   },
   {
     "full_name": "react/react",
-    "stargazers_count": 252533,
-    "open_issues_count": 1723,
-    "forks_count": 51911
+    "stargazers_count": 251404,
+    "open_issues_count": 1757,
+    "forks_count": 51921
   },
   {
     "full_name": "airbytehq/airbyte",
-    "stargazers_count": 22513,
-    "open_issues_count": 2899,
-    "forks_count": 5528
+    "stargazers_count": 22533,
+    "open_issues_count": 2912,
+    "forks_count": 5532
   },
   {
     "full_name": "springframeworkguru/spring5webapp",
-    "stargazers_count": 755,
+    "stargazers_count": 754,
     "open_issues_count": 100,
-    "forks_count": 18589
+    "forks_count": 18588
   },
   {
     "full_name": "kubernetes-client/java",
     "stargazers_count": 4020,
-    "open_issues_count": 9,
-    "forks_count": 2123
+    "open_issues_count": 10,
+    "forks_count": 2128
   },
   {
     "full_name": "quarkusio/quarkus",
     "stargazers_count": 16034,
-    "open_issues_count": 2974,
-    "forks_count": 3414
+    "open_issues_count": 2957,
+    "forks_count": 3429
   },
   {
     "full_name": "Azure/azure-sdk-for-java",
     "stargazers_count": 2564,
-    "open_issues_count": 523,
+    "open_issues_count": 496,
     "forks_count": 2222
   },
   {
@@ -61,14 +61,14 @@
   },
   {
     "full_name": "in28minutes/devops-master-class",
-    "stargazers_count": 3007,
+    "stargazers_count": 3010,
     "open_issues_count": 27,
     "forks_count": 6834
   },
   {
     "full_name": "jwasham/coding-interview-university",
-    "stargazers_count": 365643,
-    "open_issues_count": 29,
-    "forks_count": 85232
+    "stargazers_count": 365764,
+    "open_issues_count": 30,
+    "forks_count": 85220
   }
 ]
