@@ -1,57 +1,57 @@
 [
   {
     "full_name": "kubernetes/kubernetes",
-    "stargazers_count": 127863,
-    "open_issues_count": 3312,
-    "forks_count": 44622
+    "stargazers_count": 127833,
+    "open_issues_count": 3298,
+    "forks_count": 44606
   },
   {
     "full_name": "datreeio/datree",
-    "stargazers_count": 6322,
+    "stargazers_count": 6321,
     "open_issues_count": 25,
     "forks_count": 355
   },
   {
     "full_name": "Developer-Y/cs-video-courses",
-    "stargazers_count": 85227,
-    "open_issues_count": 5,
-    "forks_count": 11681
+    "stargazers_count": 85257,
+    "open_issues_count": 6,
+    "forks_count": 11675
   },
   {
     "full_name": "react/react",
-    "stargazers_count": 251553,
-    "open_issues_count": 1752,
-    "forks_count": 52036
+    "stargazers_count": 251573,
+    "open_issues_count": 1783,
+    "forks_count": 51935
   },
   {
     "full_name": "airbytehq/airbyte",
-    "stargazers_count": 22556,
-    "open_issues_count": 2866,
-    "forks_count": 5516
+    "stargazers_count": 22564,
+    "open_issues_count": 2870,
+    "forks_count": 5519
   },
   {
     "full_name": "springframeworkguru/spring5webapp",
-    "stargazers_count": 753,
+    "stargazers_count": 755,
     "open_issues_count": 100,
-    "forks_count": 18577
+    "forks_count": 18575
   },
   {
     "full_name": "kubernetes-client/java",
-    "stargazers_count": 4023,
+    "stargazers_count": 4024,
     "open_issues_count": 13,
     "forks_count": 2127
   },
   {
     "full_name": "quarkusio/quarkus",
-    "stargazers_count": 16052,
-    "open_issues_count": 2968,
-    "forks_count": 3450
+    "stargazers_count": 16061,
+    "open_issues_count": 3001,
+    "forks_count": 3465
   },
   {
     "full_name": "Azure/azure-sdk-for-java",
     "stargazers_count": 2564,
-    "open_issues_count": 514,
-    "forks_count": 2226
+    "open_issues_count": 523,
+    "forks_count": 2228
   },
   {
     "full_name": "in28minutes/spring-master-class",
@@ -61,14 +61,14 @@
   },
   {
     "full_name": "in28minutes/devops-master-class",
-    "stargazers_count": 3011,
+    "stargazers_count": 3013,
     "open_issues_count": 27,
-    "forks_count": 6832
+    "forks_count": 6834
   },
   {
     "full_name": "jwasham/coding-interview-university",
-    "stargazers_count": 365965,
-    "open_issues_count": 37,
-    "forks_count": 85264
+    "stargazers_count": 366121,
+    "open_issues_count": 40,
+    "forks_count": 85221
   }
 ]
