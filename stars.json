@@ -1,74 +1,74 @@
 [
   {
     "full_name": "kubernetes/kubernetes",
-    "stargazers_count": 127833,
-    "open_issues_count": 3298,
-    "forks_count": 44606
+    "stargazers_count": 127999,
+    "open_issues_count": 3369,
+    "forks_count": 44650
   },
   {
     "full_name": "datreeio/datree",
     "stargazers_count": 6321,
     "open_issues_count": 25,
-    "forks_count": 355
+    "forks_count": 354
   },
   {
     "full_name": "Developer-Y/cs-video-courses",
-    "stargazers_count": 85257,
-    "open_issues_count": 6,
-    "forks_count": 11675
+    "stargazers_count": 85282,
+    "open_issues_count": 5,
+    "forks_count": 11669
   },
   {
     "full_name": "react/react",
-    "stargazers_count": 251573,
-    "open_issues_count": 1783,
-    "forks_count": 51935
+    "stargazers_count": 251687,
+    "open_issues_count": 1812,
+    "forks_count": 51936
   },
   {
     "full_name": "airbytehq/airbyte",
-    "stargazers_count": 22564,
-    "open_issues_count": 2870,
-    "forks_count": 5519
+    "stargazers_count": 22568,
+    "open_issues_count": 2879,
+    "forks_count": 5525
   },
   {
     "full_name": "springframeworkguru/spring5webapp",
     "stargazers_count": 755,
     "open_issues_count": 100,
-    "forks_count": 18575
+    "forks_count": 18568
   },
   {
     "full_name": "kubernetes-client/java",
-    "stargazers_count": 4024,
+    "stargazers_count": 4026,
     "open_issues_count": 13,
     "forks_count": 2127
   },
   {
     "full_name": "quarkusio/quarkus",
-    "stargazers_count": 16061,
-    "open_issues_count": 3001,
-    "forks_count": 3465
+    "stargazers_count": 16072,
+    "open_issues_count": 2983,
+    "forks_count": 3471
   },
   {
     "full_name": "Azure/azure-sdk-for-java",
     "stargazers_count": 2564,
-    "open_issues_count": 523,
-    "forks_count": 2228
+    "open_issues_count": 515,
+    "forks_count": 2225
   },
   {
     "full_name": "in28minutes/spring-master-class",
-    "stargazers_count": 1186,
+    "stargazers_count": 1184,
     "open_issues_count": 32,
     "forks_count": 1435
   },
   {
     "full_name": "in28minutes/devops-master-class",
-    "stargazers_count": 3013,
+    "stargazers_count": 3015,
     "open_issues_count": 27,
-    "forks_count": 6834
+    "forks_count": 6837
   },
   {
     "full_name": "jwasham/coding-interview-university",
-    "stargazers_count": 366121,
-    "open_issues_count": 40,
-    "forks_count": 85221
+    "stargazers_count": 366243,
+    "open_issues_count": 45,
+    "forks_count": 85220
   }
 ]
