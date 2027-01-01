@@ -1,9 +1,9 @@
 [
   {
     "full_name": "kubernetes/kubernetes",
-    "stargazers_count": 127999,
-    "open_issues_count": 3369,
-    "forks_count": 44650
+    "stargazers_count": 128102,
+    "open_issues_count": 3428,
+    "forks_count": 44665
   },
   {
     "full_name": "datreeio/datree",
@@ -13,45 +13,45 @@
   },
   {
     "full_name": "Developer-Y/cs-video-courses",
-    "stargazers_count": 85282,
-    "open_issues_count": 5,
+    "stargazers_count": 85303,
+    "open_issues_count": 7,
     "forks_count": 11669
   },
   {
     "full_name": "react/react",
-    "stargazers_count": 251687,
-    "open_issues_count": 1812,
-    "forks_count": 51936
+    "stargazers_count": 251808,
+    "open_issues_count": 1881,
+    "forks_count": 51937
   },
   {
     "full_name": "airbytehq/airbyte",
-    "stargazers_count": 22568,
-    "open_issues_count": 2879,
-    "forks_count": 5525
+    "stargazers_count": 22573,
+    "open_issues_count": 2893,
+    "forks_count": 5527
   },
   {
     "full_name": "springframeworkguru/spring5webapp",
     "stargazers_count": 755,
     "open_issues_count": 100,
-    "forks_count": 18568
+    "forks_count": 18564
   },
   {
     "full_name": "kubernetes-client/java",
-    "stargazers_count": 4026,
-    "open_issues_count": 13,
-    "forks_count": 2127
+    "stargazers_count": 4028,
+    "open_issues_count": 14,
+    "forks_count": 2126
   },
   {
     "full_name": "quarkusio/quarkus",
-    "stargazers_count": 16072,
-    "open_issues_count": 2983,
-    "forks_count": 3471
+    "stargazers_count": 16061,
+    "open_issues_count": 2989,
+    "forks_count": 3468
   },
   {
     "full_name": "Azure/azure-sdk-for-java",
     "stargazers_count": 2564,
-    "open_issues_count": 515,
-    "forks_count": 2225
+    "open_issues_count": 520,
+    "forks_count": 2226
   },
   {
     "full_name": "in28minutes/spring-master-class",
@@ -63,12 +63,12 @@
     "full_name": "in28minutes/devops-master-class",
     "stargazers_count": 3015,
     "open_issues_count": 27,
-    "forks_count": 6837
+    "forks_count": 6840
   },
   {
     "full_name": "jwasham/coding-interview-university",
-    "stargazers_count": 366243,
-    "open_issues_count": 45,
-    "forks_count": 85220
+    "stargazers_count": 366400,
+    "open_issues_count": 47,
+    "forks_count": 85215
   }
 ]
